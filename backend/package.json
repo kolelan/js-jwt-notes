@@ -1,0 +1,30 @@
+{
+  "name": "notes-backend",
+  "version": "1.0.0",
+  "description": "Backend for notes app with JWT and OAuth",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "docker:build": "docker build -t notes-backend .",
+    "docker:run": "docker run -p 5000:5000 notes-backend",
+    "docker:compose": "docker-compose up backend",
+    "docker:compose:dev": "docker-compose -f docker-compose.dev.yml up"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "passport": "^0.6.0",
+    "passport-jwt": "^4.0.1",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-vkontakte": "^0.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,10 @@
+project/
+├── backend/
+│   ├── src/
+│   ├── package.json
+│   └── ...
+├── frontend/
+│   ├── src/
+│   ├── package.json
+│   └── ...
+└── README.md
